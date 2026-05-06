@@ -1,0 +1,9 @@
+Mantener un registro de cambios con Git es fundamental en el desarrollo
+de software porque permite saber exactamente qué se modificó, cuándo
+y quién lo hizo. Esto facilita encontrar errores y revertir cambios
+cuando algo falla. Sin un sistema de control de versiones, trabajar
+en equipo sería caótico, ya que varias personas modifican los mismos
+archivos. Git permite que cada integrante trabaje de forma independiente
+y luego combine sus aportes sin perder información. Además, el historial
+de commits sirve como documentación del proceso de desarrollo, lo cual
+es muy valioso para entender la evolución del proyecto a largo plazo.
